@@ -1,0 +1,603 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* -------------------------- */
+/* HEADER */
+/* -------------------------- */
+
+header {
+    width: 100%;
+    background: #fff;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+header img {
+    height: 45px;
+}
+
+.company-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+}
+
+.call-us {
+    margin-left: auto;
+    font-size: 16px;
+    color: #800000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* -------------------------- */
+/* MOBILE CATEGORY CARDS */
+/* -------------------------- */
+
+.mobile-card {
+    display: none;
+}
+
+.card {
+    background: #fff;
+    margin: 12px;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.icon-box {
+    background: #b42323;
+    color: #fff;
+    font-size: 32px;
+    width: 62px;
+    height: 62px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text .title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #555;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 30px;
+    color: #333;
+}
+
+
+
+/* -------------------------- */
+/* DESKTOP HERO */
+/* -------------------------- */
+
+.hero {
+    width: 100%;
+    height: 380px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: white;
+    text-shadow: 0 3px 12px rgba(0,0,0,0.4);
+}
+
+
+
+/* -------------------------- */
+/* DESKTOP GRID */
+/* -------------------------- */
+
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.desktop-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 40px 40px;
+}
+
+.item {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: .2s;
+}
+
+.item:hover {
+    transform: translateY(-4px);
+}
+
+.item h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.item p {
+    margin-top: 10px;
+    color: #555;
+}
+
+
+
+/* -------------------------- */
+/* VISA SECTIONS */
+/* -------------------------- */
+
+section {
+    padding: 20px 40px 60px;
+}
+
+.visa-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.visa-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.visa-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.visa-card p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.learn-btn {
+    background: #b42323;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.learn-btn:hover {
+    background: #8f1b1b;
+}
+
+
+
+/* -------------------------- */
+/* MOBILE RESPONSIVE */
+/* -------------------------- */
+
+@media (max-width: 768px) {
+
+    header .company-name {
+        display: none;
+    }
+
+    .call-us {
+        font-size: 15px;
+    }
+
+    /* show mobile cards */
+    .mobile-card {
+        display: block;
+        margin-top: 10px;
+    }
+
+    /* hide desktop content */
+    .hero,
+    .desktop-grid,
+    section {
+        display: none;
+    }
+}
+/* FOOTER */
+.footer {
+    background: #a01919;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 50px;
+    font-family: 'Inter', sans-serif;
+}
+
+.footer-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.footer-item {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-item i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-social a {
+    color: #ffffff;
+    font-size: 24px;
+    transition: 0.2s ease;
+}
+
+.footer-social a:hover {
+    opacity: 0.7;
+}
+
+.footer-copy {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-top: 20px;
+}
+/* MOBILE HERO */
+.mobile-hero {
+    display: none;
+}
+
+.mobile-hero img {
+    width: 100%;
+    border-radius: 0;
+}
+
+.mobile-hero-text {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    width: 90%;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+/* SHOW ONLY ON MOBILE */
+@media (max-width: 768px) {
+    .mobile-hero {
+        display: block;
+        position: relative;
+        margin-bottom: 20px;
+    }
+
+    .hero { 
+        display: none; /* Desktop hero hide in mobile */
+    }
+}
+/* MOBILE HERO */
+.mobile-hero {
+    display: none;
+    position: relative;
+}
+
+.mobile-hero img {
+    width: 100%;
+    height: 320px;       /* 👈 Image now smaller */
+    object-fit: cover;   /* 👈 Crop properly, no stretch */
+    border-radius: 0;
+}
+
+.mobile-hero-text {
+    position: absolute;
+    top: 45%;             /* 👈 Moves text down nicely */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    width: 90%;
+    line-height: 1.2;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+}
+
+/* Show only on mobile */
+@media (max-width: 768px) {
+    .mobile-hero {
+        display: block;
+        margin-bottom: 20px;
+    }
+    .hero {
+        display: none;
+    }
+}
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background: #b71c1c;      /* same dark red */
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box img {
+    width: 38px;
+    height: 38px;
+    filter: brightness(0) invert(1);   /* converts icon to pure white */
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 18px;
+    margin: 14px;.icon-box {
+    background: #b71c1c;
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-box i {
+    color: white;
+    font-size: 32px;
+}
+
+    border-radius: 14px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.08);
+}
+/* DESKTOP VISA PAGE GRID */
+.visa-heading {
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0 20px;
+    font-weight: 700;
+}
+
+.visa-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.visa-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-top: 6px solid #b71c1c;
+}
+
+.visa-card h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.visa-card p {
+    margin: 10px 0 20px;
+    color: #555;
+}
+
+.learn-more {
+    display: inline-block;
+    background: #b71c1c;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.learn-more:hover {
+    background: #8b1313;
+}
+
+/* FOOTER FIX */
+footer {
+    background: #b71c1c;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.footer-icons i {
+    font-size: 24px;
+    margin: 0 12px;
+    color: white;
+}
+/* BACK TO HOME BUTTON */
+.back-home {
+    display: inline-block;
+    margin: 20px 20px;
+    padding: 10px 18px;
+    background: #b71c1c;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.15);
+}
+
+.back-home:hover {
+    background: #8a1414;
+}
+.visa-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.work-section {
+    padding: 20px;
+}
+
+.work-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    margin: 25px 15px;
+    border-top: 6px solid #b80000;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+}
+
+.work-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.work-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.learn-btn {
+    background: #b80000;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.learn-btn:hover {
+    background: #8d0000;
+}
+
+@media (min-width: 900px) {
+    .work-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        padding: 20px 60px;
+    }
+}
+.footer a {
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: 500;
+}
+
+.footer a:hover {
+    opacity: 0.8;
+}
+footer a {
+    color: white !important;
+    text-decoration: none !important;
+    font-size: 16px;
+}
+
+footer a:hover {
+    opacity: 0.8;
+}
+
+footer i {
+    color: white !important;
+    font-size: 20px;
+}
+
+.footer-icons a i {
+    font-size: 28px !important;
+    margin: 0 10px;
+}
+.footer-phone {
+    margin-bottom: 10px !important; 
+}
+
+.footer-address {
+    margin-top: 10px !important;
+    margin-bottom: 15px !important;
+}
+.footer-phone,
+.footer-address {
+    display: block;        /* Force them to appear on separate lines */
+}
+
+.footer-phone {
+    margin-bottom: 18px !important; /* Bigger gap between them */
+}
+
+.footer-address {
+    margin-top: 5px !important;
+}
+
